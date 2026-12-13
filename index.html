@@ -447,7 +447,8 @@ input[type=range]{display:block;width:100%;height:44px;margin:0;accent-color:var
 .org::after{content:"";position:absolute;bottom:calc(100% - 22px);left:50%;width:22px;height:52px;margin-left:-11px;background:var(--tone);border:2px solid var(--ink);clip-path:inset(0 0 14px 0)}
 .oh{display:flex;align-items:center;gap:14px}
 .lg{position:relative;flex:none;display:grid;place-items:center;width:78px;height:78px;overflow:hidden;background:var(--tone);border:2px solid var(--ink);font:400 26px/.9 var(--px)}
-.lg img{position:absolute;inset:0;width:100%;height:100%;padding:6px;object-fit:contain;background:#fff}
+.lg img{position:absolute;inset:0;width:100%;height:100%;padding:3px;object-fit:contain;background:#fff}
+.lg img.full{padding:0;object-fit:cover}
 .org h3{font:800 21px/1.15 var(--sans);letter-spacing:-.01em}
 .role{margin-top:6px;color:var(--mute)}
 .org .stamp{align-self:flex-start}
@@ -468,8 +469,9 @@ input[type=range]{display:block;width:100%;height:44px;margin:0;accent-color:var
   </header>
   <div class="orgs">
     <article class="org" style="--tone:var(--y)">
-      <div class="oh"><div class="lg"><span>ASEEL</span><img src="assets/logos/aseel.png" alt="ASEEL at Penn State logo" loading="lazy" onerror="this.remove()"></div><div><h3>ASEEL at Penn State</h3><p class="mono role">Director of Strategy and Ideation</p></div></div>
-      <span class="mono stamp">Now</span>
+      <div class="oh"><div class="lg"><span>ASEEL</span><img class="full" src="assets/logos/aseel.png" alt="ASEEL at Penn State logo" loading="lazy" onerror="this.remove()"></div><div><h3>ASEEL at Penn State</h3><p class="mono role">Director of Strategy and Ideation</p></div></div>
+      <span class="mono stamp">Dec 2026 to now</span>
+      <p class="hand">before that: Co-Operations Chair, from Jan 2026</p>
       <div class="ibt">
         <svg class="dd" viewBox="0 0 120 70" aria-hidden="true"><path d="M42 16 L28 66 M42 16 L56 66 M33 48 H51 M37.5 32 H46.5"/><circle cx="42" cy="12" r="4" fill="#151515"/><path d="M52 5 a10 10 0 0 1 0 14 M59 0 a17 17 0 0 1 0 24 M32 5 a10 10 0 0 0 0 14 M25 0 a17 17 0 0 0 0 24"/><path d="M82 26 H110 V66 H82 Z" style="fill:var(--card)"/><path d="M88 40 l5 5 l10 -12 M88 56 H104"/></svg>
         <div class="nums"><p><b>Ibtikar</b><span>two day innovation challenge</span></p></div>
@@ -484,7 +486,7 @@ input[type=range]{display:block;width:100%;height:44px;margin:0;accent-color:var
       <div class="chips"><span>Food drives</span><span>Flu clinic</span><span>Youth tutoring</span><span>Mosque build</span></div>
     </article>
     <article class="org" style="--tone:var(--p)">
-      <div class="oh"><div class="lg"><span>OSA</span><img src="assets/logos/osa.png" alt="Omani Students Association at Penn State logo" loading="lazy" onerror="this.remove()"></div><div><h3>Omani Students Association at Penn State</h3><p class="mono role">Event Coordinator</p></div></div>
+      <div class="oh"><div class="lg"><span>OSA</span><img class="full" src="assets/logos/osa.png" alt="Omani Students Association at Penn State logo" loading="lazy" onerror="this.remove()"></div><div><h3>Omani Students Association at Penn State</h3><p class="mono role">Event Coordinator</p></div></div>
       <span class="mono stamp">May 2025 to now</span>
       <div class="nums"><p><b>$60K</b><span>funded</span></p><p><b>500+</b><span>attendees</span></p></div>
       <p class="hand">directed Omani National Day, the largest held outside Oman</p>
