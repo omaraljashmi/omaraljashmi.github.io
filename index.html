@@ -110,7 +110,7 @@ mark.sw{animation:sw .35s}
 .cta{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:30px}
 .pol{background:#fff;padding:10px 10px 12px;box-shadow:3px 4px 0 rgba(21,21,21,.16)}
 .ph{position:relative;aspect-ratio:4/5;display:grid;place-items:center;overflow:hidden;text-align:center;background:repeating-linear-gradient(45deg,#ebe8df 0 8px,#f3f0e8 8px 16px);font:20px/1.1 var(--hand);color:var(--mute)}
-.ph span{display:none}.ph.none span{display:block}
+.ph span{display:none}.ph:has(img.bad) span{display:block}.ph img.bad{opacity:0}
 .ph img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;pointer-events:none}
 .pol.land .ph{aspect-ratio:4/3}.pol.wide .ph{aspect-ratio:1}
 .pol figcaption{font:20px/1 var(--hand);text-align:center;padding-top:11px}
@@ -157,7 +157,7 @@ mark.sw{animation:sw .35s}
       </svg>
       <span class="mono"><b id="r2">R² 0.00</b><span>tap to shuffle</span></span>
     </button>
-    <figure class="pol drag tape" style="--r:5deg"><div class="ph"><span>photo<br>coming soon</span><img src="assets/omar.jpg" alt="Omar Al Jashmi smiling in a dark suit and red tie under a tree in pink bloom" width="584" height="730" onerror="this.parentNode.classList.add('none');this.remove()"></div><figcaption>that's me</figcaption></figure>
+    <figure class="pol drag tape" style="--r:5deg"><div class="ph"><span>photo<br>coming soon</span><img src="assets/omar.jpg" alt="Omar Al Jashmi smiling in a dark suit and red tie under a tree in pink bloom" width="584" height="730" onerror="this.classList.add('bad')" onload="this.classList.remove('bad')"></div><figcaption>that's me</figcaption></figure>
     <span class="tag drag t tg4" style="--r:-6deg;background:var(--y)">asks why, a lot</span>
     <p class="hand hint">drag the stickers</p>
     <svg class="arr" viewBox="0 0 90 60" width="90" height="60" aria-hidden="true"><path d="M84 8 C58 2 30 14 12 48 M12 48 l2 -15 M12 48 l14 -5" fill="none" stroke="#151515" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -449,6 +449,7 @@ input[type=range]{display:block;width:100%;height:44px;margin:0;accent-color:var
 .lg{position:relative;flex:none;display:grid;place-items:center;width:78px;height:78px;overflow:hidden;background:var(--tone);border:2px solid var(--ink);font:400 26px/.9 var(--px)}
 .lg img{position:absolute;inset:0;width:100%;height:100%;padding:3px;object-fit:contain;background:#fff}
 .lg img.full{padding:0;object-fit:cover}
+.lg img.bad{opacity:0}
 .org h3{font:800 21px/1.15 var(--sans);letter-spacing:-.01em}
 .role{margin-top:6px;color:var(--mute)}
 .org .stamp{align-self:flex-start}
@@ -469,7 +470,7 @@ input[type=range]{display:block;width:100%;height:44px;margin:0;accent-color:var
   </header>
   <div class="orgs">
     <article class="org" style="--tone:var(--y)">
-      <div class="oh"><div class="lg"><span>ASEEL</span><img class="full" src="assets/logos/aseel.png" alt="ASEEL at Penn State logo" loading="lazy" onerror="this.remove()"></div><div><h3>ASEEL at Penn State</h3><p class="mono role">Director of Strategy and Ideation</p></div></div>
+      <div class="oh"><figure class="lg"><span>ASEEL</span><img class="full" src="assets/logos/aseel.png" alt="ASEEL at Penn State logo" loading="lazy" onerror="this.classList.add('bad')" onload="this.classList.remove('bad')"></figure><div><h3>ASEEL at Penn State</h3><p class="mono role">Director of Strategy and Ideation</p></div></div>
       <span class="mono stamp">Dec 2026 to now</span>
       <p class="hand">before that: Co-Operations Chair, from Jan 2026</p>
       <div class="ibt">
@@ -479,14 +480,14 @@ input[type=range]{display:block;width:100%;height:44px;margin:0;accent-color:var
       <div class="chips"><span>STC as sponsor and judges</span><span>Academic support</span><span>Skill building</span><span>Industry engagement</span></div>
     </article>
     <article class="org" style="--tone:var(--g)">
-      <div class="oh"><div class="lg"><span>AYS</span><img src="assets/logos/ays.png" alt="Arabian Youth Society logo" loading="lazy" onerror="this.remove()"></div><div><h3>Arabian Youth Society</h3><p class="mono role">Event Coordinator</p></div></div>
+      <div class="oh"><figure class="lg"><span>AYS</span><img src="assets/logos/ays.png" alt="Arabian Youth Society logo" loading="lazy" onerror="this.classList.add('bad')" onload="this.classList.remove('bad')"></figure><div><h3>Arabian Youth Society</h3><p class="mono role">Event Coordinator</p></div></div>
       <span class="mono stamp">Jan 2026 to now</span>
       <div class="nums"><p><b>18</b><span>volunteers mobilized</span></p><div class="vol" id="vol" role="img" aria-label="18 dots"></div></div>
       <p class="hand">service projects with the One Hand Foundation</p>
       <div class="chips"><span>Food drives</span><span>Flu clinic</span><span>Youth tutoring</span><span>Mosque build</span></div>
     </article>
     <article class="org" style="--tone:var(--p)">
-      <div class="oh"><div class="lg"><span>OSA</span><img class="full" src="assets/logos/osa.png" alt="Omani Students Association at Penn State logo" loading="lazy" onerror="this.remove()"></div><div><h3>Omani Students Association at Penn State</h3><p class="mono role">Event Coordinator</p></div></div>
+      <div class="oh"><figure class="lg"><span>OSA</span><img class="full" src="assets/logos/osa.png" alt="Omani Students Association at Penn State logo" loading="lazy" onerror="this.classList.add('bad')" onload="this.classList.remove('bad')"></figure><div><h3>Omani Students Association at Penn State</h3><p class="mono role">Event Coordinator</p></div></div>
       <span class="mono stamp">May 2025 to now</span>
       <div class="nums"><p><b>$60K</b><span>funded</span></p><p><b>500+</b><span>attendees</span></p></div>
       <p class="hand">directed Omani National Day, the largest held outside Oman</p>
@@ -532,7 +533,7 @@ input[type=range]{display:block;width:100%;height:44px;margin:0;accent-color:var
 <section class="sec" id="about"><div class="wrap ab">
   <div>
     <header class="sh"><p class="hand">about me</p><h2 class="px">About</h2></header>
-    <figure class="pol drag tape tb" style="--r:-4deg"><div class="ph"><span>photo<br>coming soon</span><img src="assets/omar-trail.jpg" alt="Omar Al Jashmi on a hiking trail with a waterfall behind him" width="960" height="1200" loading="lazy" onerror="this.parentNode.classList.add('none');this.remove()"></div><figcaption>also me, on the trail</figcaption></figure>
+    <figure class="pol drag tape tb" style="--r:-4deg"><div class="ph"><span>photo<br>coming soon</span><img src="assets/omar-trail.jpg" alt="Omar Al Jashmi on a hiking trail with a waterfall behind him" width="960" height="1200" loading="lazy" onerror="this.classList.add('bad')" onload="this.classList.remove('bad')"></div><figcaption>also me, on the trail</figcaption></figure>
   </div>
   <div>
     <div class="tix drag tape" style="--r:-1.2deg">
@@ -664,8 +665,8 @@ input[type=range]{display:block;width:100%;height:44px;margin:0;accent-color:var
     </article>
   </div>
   <div class="also">
-    <figure class="pol wide drag tape tb" style="--r:2deg"><div class="ph"><span>photo<br>coming soon</span><img src="assets/coffee-station.jpg" alt="A wall covered in coffee bags above a grinder, an espresso machine and a pour over setup, with a cat sitting on the counter" width="1040" height="1040" loading="lazy" onerror="this.parentNode.classList.add('none');this.remove()"></div><figcaption>my coffee station</figcaption></figure>
-    <figure class="pol land drag tape" style="--r:-3deg"><div class="ph"><span>photo<br>coming soon</span><img src="assets/cats.jpg" alt="Two cats, Luka and Bon Bon, asleep on a rug with their paws touching, next to a game controller" width="1200" height="900" loading="lazy" onerror="this.parentNode.classList.add('none');this.remove()"></div><figcaption>Luka and Bon Bon</figcaption></figure>
+    <figure class="pol wide drag tape tb" style="--r:2deg"><div class="ph"><span>photo<br>coming soon</span><img src="assets/coffee-station.jpg" alt="A wall covered in coffee bags above a grinder, an espresso machine and a pour over setup, with a cat sitting on the counter" width="1040" height="1040" loading="lazy" onerror="this.classList.add('bad')" onload="this.classList.remove('bad')"></div><figcaption>my coffee station</figcaption></figure>
+    <figure class="pol land drag tape" style="--r:-3deg"><div class="ph"><span>photo<br>coming soon</span><img src="assets/cats.jpg" alt="Two cats, Luka and Bon Bon, asleep on a rug with their paws touching, next to a game controller" width="1200" height="900" loading="lazy" onerror="this.classList.add('bad')" onload="this.classList.remove('bad')"></div><figcaption>Luka and Bon Bon</figcaption></figure>
     <p><span class="hand">also:</span><span class="tag drag t" style="--r:-3deg;background:var(--p)">F1 weekends</span><span class="tag drag t" style="--r:2deg;background:var(--g)">fútbol</span></p>
   </div>
 </div></section>
